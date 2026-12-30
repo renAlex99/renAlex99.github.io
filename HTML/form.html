@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Regstration</h1>
+    <form action="request.php" method="get">
+        <label for="name">Name</label>
+        <input type="text" name="stuName" id="name">
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" name="stuEmail" id="email">
+        <br><br>
+
+        <label for="password">Password</label>
+        <input type="password" name="stupassword" id="password">
+        <br><br> 
+
+        <label for="">Phone</label>
+        <input type="number" name="stuPhone" id="phone">
+        <br><br>
+
+        <label for="Passport">Passport</label>
+        <input type="file" accept="image/*" name="stuPassport" id="Passport">
+        <br><br>
+        <label for="year">Year</label>
+        <select name="stuYear" id="year">
+            <option value="">Choose your Year</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+        </select>
+        <br><br>
+
+        <label for="">Gender</label>
+        <br>
+
+        <input type="radio" name="gender" id="male" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" id="female" value="Female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <label for="">Hobby</label>
+        <br>
+
+        <input type="checkbox" name="travelling" id="travelling" value="Travelling">
+        <label for="travelling">Travelling</label>
+
+        <input type="checkbox" name="swimming" id="swimming" value="Swimming">
+        <label for="swimming">Swimming</label>
+
+        <input type="checkbox" name="reading" id="reading" value="Reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" name="singing" id="singing" value="Singing">
+        <label for="singing">Singing</label>
+        <br><br>
+
+        <label for="address">Address</label>
+        <br>
+        <textarea name="stuAddress" id="address" rows="10" cols="35"></textarea>
+        <br><br>
+
+        <input type="time" name="" id="">
+        <input type="date" name="" id="">
+        <input type="month" name="" id="">
+        <input type="color" name="" id="">
+        <input type="text" name="" id="" required>
+        <br><br>
+
+        <input type="text" name="city1" id="" value="Mandalay">
+        <input type="text" name="city2" id="" value="Yangon" readonly>
+        <input type="text" name="ph" id="" placeholder="09- - - - - - -">
+        <br><br>
+
+        <button type="submit">Save</button>
+    </form>
+</body>
+</html>
